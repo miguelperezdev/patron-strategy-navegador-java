@@ -1,0 +1,35 @@
+# OS y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Archivos de bloqueo de Office
+~$*
+
+# Java / Gradle / Maven
+*.class
+out/
+target/
+build/
+.gradle/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Node
+node_modules/
+
+# Variables de entorno y secretos
+.env
